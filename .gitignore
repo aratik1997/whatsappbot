@@ -1,0 +1,18 @@
+# Dependencies (reinstall with: npm install)
+node_modules/
+
+# Portable bundle — large binaries, generated with make-portable.bat
+# runtime/ = bundled portable Node.js, browser/ = bundled Chromium
+runtime/
+browser/
+
+# Runtime data — created on first run
+# data/ = SQLite DB + WhatsApp login session, uploads/ = campaign photos
+data/
+uploads/
+.wwebjs_auth/
+.wwebjs_cache/
+
+# Secrets & logs
+.env
+*.log
